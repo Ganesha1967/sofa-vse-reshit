@@ -4,7 +4,7 @@
 
 🔗 **Демо:** [sofa-vse-reshaet](https://ganesha1967.github.io/sofa-vse-reshaet)
 
-## 🛠 Технологический стек
+## Технологический стек
 
 - **HTML5** - семантическая разметка
 - **Tailwind CSS** - utility-first стилизация и адаптивность
